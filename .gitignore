@@ -1,0 +1,18 @@
+# Build artifacts
+*.skill
+!slick.skill
+*.zip
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
